@@ -17,7 +17,7 @@ jobs:
       - name: Extract Android project
         run: |
           mkdir -p project-src
-          unzip -o DATA_AUDIT_PRO_ANDROID_V1.zip -d project-src
+          unzip -o DATA_AUDIT_PRO_ANDROID_V2_SOURCE.zip -d project-src
           PROJECT_DIR=$(dirname "$(find project-src -name settings.gradle -print -quit)")
           if [ -z "$PROJECT_DIR" ] || [ ! -f "$PROJECT_DIR/settings.gradle" ]; then
             echo "ERROR: settings.gradle not found"
